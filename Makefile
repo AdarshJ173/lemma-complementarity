@@ -28,3 +28,7 @@ test: test-instances
 .PHONY: manifests
 manifests: build/prepare
 	python3 src/manifests.py
+
+.PHONY: preflight
+preflight: test
+	python3 src/preflight.py
