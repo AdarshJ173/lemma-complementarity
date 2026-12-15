@@ -1,0 +1,13 @@
+{
+  "executable_sha256": "3f6c9b574d15a77a6a2264fa6e28c73cda703bafefae343e30e3e96ec51d6784",
+  "implementation": "47048cb248aefec28c6958b3a34fafd6ba36b784",
+  "measure_seconds": {
+    "0038-9-11": 1.0612,
+    "1461-9-11": 1.2281
+  },
+  "queries_sha256": "24156230dae7b5c373c46500c5cc716d38870e1d5e0396d175f3c50635af783d",
+  "reference_sha256": "96fd6ef708d9cefd51a1c6d42b014f4de74883471a44ec82e8e2bf72e6993414",
+  "rows": 82,
+  "status": "matched",
+  "total_seconds": 5.655
+}
