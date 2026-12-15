@@ -12,7 +12,7 @@ def jobs_for(stage, pool, selected=None, audit=None):
         eligible = set(selected['R_list']) | set(selected['G_list']) | {selected['W']}
         return sorted(pool) + sorted(eligible)
     if stage=='cap':
-        return sorted({k for p in audit for k in p.split('+')}) + sorted(audit)
+        return sorted(pool) + sorted(audit)  # Full single ranks, fixed pair union.
     raise ValueError(stage)
 
 

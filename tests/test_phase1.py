@@ -112,3 +112,23 @@ class CheckerIO(unittest.TestCase):
             b.write_text('id,value\nrow1,1\n')
             with self.assertRaises(ValueError):
                 compare_files(a,b)
+
+
+class CrossImplementation(unittest.TestCase):
+    def test_synthetic_frozen_selection(self):
+        from phase1 import check_scores
+        from jobs import jobs_for
+        single=list('abcdefgh')
+        keys=[str(i) for i in range(22)]
+        base=[5]*len(keys)
+        for stage in ('T','H','cap'):
+            jobs=jobs_for(stage,single, None if stage=='T' else f, pairs(single))
+            ds={job:[4 if 'a' in job else 5]*len(keys) for job in jobs}
+            ds['g+h']=[3]*len(keys)
+            sv=savings(base,ds)
+            scores={k:sum(v) for k,v in sv.items()}
+            if stage=='T':
+                f=select(single,scores)
+            result=evaluate(keys,sv,f,stage)
+            reports={k:pair_report(base,sv,k,scores) for k in ds if '+' in k}
+            check_scores(keys,base,ds,scores,f,result,reports,stage)
