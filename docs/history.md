@@ -29,3 +29,9 @@ The pilot at `88947b0` exposed base distances and candidate depths. [Opus's sepa
 * 0218 and 1109 encode the same equations. Each changed axiom follows from the other presentation in two steps without exceeding the larger endpoint size. Use them to compare proof costs on identical inputs.
 * A specialized lemma can score higher on interaction than its generalization while saving no more total steps. Use undominated candidates and fixed targets for proof length. Search effort is a different outcome.
 * The final review requested a practical comparison with strong selection rules and a separate sufficient certificate against all pairs with nonpositive net interaction. A certificate alone does not show the pair was hard to identify.
+
+## Protocol review, 15 December 2026
+
+Neon's [conditional review](../archive/memos/12.md) of `4ecf5fa` exposed three actionable risks. The large size-nine pool can crowd out smaller reusable rules. A high ratio can rest on very few successes. Two checkers could also sample different rows. Accept the size quotas, breadth and deletion tests, and domain-specific hash inputs. Re-evaluate the best eligible comparators on the reduced rows without changing eligibility. Use the fixed cap comparators for cap checks.
+
+The 241 and 187 smaller candidates were counted at application cap nine. Recompute at eleven before reporting actual availability. Record list sizes and fixed comparator scores on confirmation. Keep a single primary draw per family and the original fixed cap comparators. No seed search, alternate winner on confirmation or whole-theory claim. The critic's clearance was conditional on those fixes. No second approval or empirical result is implied.
