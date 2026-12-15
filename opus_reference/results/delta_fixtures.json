@@ -1,0 +1,80 @@
+[
+ {
+  "fixture": "comm: target itself as lemma A, axiom as lemma B",
+  "cap": 5,
+  "mode": "global",
+  "lemma_A": "(x*y)*z = z*(y*x)",
+  "lemma_B": "x*y = y*x",
+  "target": "(x*y)*z = z*(y*x)",
+  "d0": 2,
+  "dA": 1,
+  "dB": 2,
+  "dAB": 1,
+  "Delta": 0
+ },
+ {
+  "fixture": "assoc: redundant distance-1 identity as both lemmas",
+  "cap": 9,
+  "mode": "global",
+  "lemma_A": "((x*y)*z)*x = (x*(y*z))*x",
+  "lemma_B": "(x*(y*z))*x = x*((y*z)*x)",
+  "target": "(((x*y)*z)*x)*y = x*(y*(z*(x*y)))",
+  "d0": 3,
+  "dA": 3,
+  "dB": 3,
+  "dAB": 3,
+  "Delta": 0
+ },
+ {
+  "fixture": "assoc: positive complementarity (toy theory)",
+  "cap": 9,
+  "mode": "global",
+  "lemma_A": "((x*x)*x)*x = x*((x*x)*x)",
+  "lemma_B": "((x*x)*y)*x = x*(x*(y*x))",
+  "target": "((x*x)*(x*x))*x = x*(((x*x)*x)*x)",
+  "d0": 3,
+  "dA": 3,
+  "dB": 3,
+  "dAB": 2,
+  "Delta": 1
+ },
+ {
+  "fixture": "assoc: same lemma twice (Delta <= 0 forced)",
+  "cap": 9,
+  "mode": "global",
+  "lemma_A": "((x*x)*x)*x = x*((x*x)*x)",
+  "lemma_B": "((x*x)*x)*x = x*((x*x)*x)",
+  "target": "((x*x)*(x*x))*x = x*(((x*x)*x)*x)",
+  "d0": 3,
+  "dA": 3,
+  "dB": 3,
+  "dAB": 3,
+  "Delta": 0
+ },
+ {
+  "fixture": "0600 instrument: lemma proved only in the 9-node box, used at cap 7",
+  "cap": 7,
+  "mode": "global",
+  "lemma_A": "((x*x)*x)*x = x*((x*x)*x)",
+  "lemma_B": "(x*y)*z = (y*z)*x",
+  "target": "((x*x)*x)*x = x*((x*x)*x)",
+  "d0": null,
+  "dA": 1,
+  "dB": null,
+  "dAB": 1,
+  "Delta": null
+ },
+ {
+  "fixture": "0600 instrument: same, box-certified mode",
+  "cap": 7,
+  "mode": "box_certified",
+  "lemma_A": "((x*x)*x)*x = x*((x*x)*x)",
+  "lemma_B": "(x*y)*z = (y*z)*x",
+  "target": "((x*x)*x)*x = x*((x*x)*x)",
+  "d0": null,
+  "dA": null,
+  "dB": null,
+  "dAB": null,
+  "Delta": null
+ }
+]
