@@ -1,4 +1,4 @@
-#include "rewrite.hpp"
+#include "search.hpp"
 #include <iostream>
 using namespace eq;
 int main(){
@@ -12,6 +12,14 @@ int main(){
     assert(u.terms.size()==3873);
     for(auto& [id,r]:theories()){
         auto g=u.graph(r);
+        Search bfs(g.size()); TwoWay bi(g.size()); Components cc(g);
+        for(int s=0;s<3873;s+=79){
+            bfs.all(g,s);
+            for(int t=0;t<3873;t+=43){
+                assert((bfs.d[t]>=0)==(cc.label[s]==cc.label[t]));
+                assert(bfs.d[t]==bi.run(g,s,t));
+            }
+        }
         for(int a=0;a<int(g.size());a++) for(int b:g[a]){
             assert(binary_search(g[b].begin(),g[b].end(),a));
             assert(support(u.terms[a])==support(u.terms[b]));
