@@ -32,3 +32,12 @@ manifests: build/prepare
 .PHONY: preflight
 preflight: test
 	python3 src/preflight.py
+
+build/measure: src/measure.hpp src/instances.hpp
+build/measure-test: tests/measure.cpp src/measure.hpp src/instances.hpp src/search.hpp src/rewrite.hpp
+	mkdir -p build
+	$(CXX) $(CXXFLAGS) $< -o $@
+.PHONY: test-measure
+test-measure: build/measure-test
+	./build/measure-test
+test: test-measure
