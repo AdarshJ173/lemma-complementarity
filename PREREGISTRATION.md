@@ -41,3 +41,54 @@ Use ascending SHA-256 digest of the UTF-8 string `LC1|family|C|M|purpose|key` wi
 **Confirmation targets H.** For each primary 9 → 11 pool only, enumerate all canonical reachable identities with both endpoints exactly 11 nodes and base distance ≥2. Exclude every pilot target key for that setting, apply the global exclusion, then take the first 2,000 by hash with purpose `confirm`. This is a fresh identity sample within the same theory. Subterms and graph components may overlap with T.
 
 Before measuring savings, commit the ordered pools and target manifests, their SHA-256 checksums and exclusion counts. Require at least 400 selection and 2,000 confirmation targets per primary setting. Shortfalls make the decision inconclusive. Report smaller controls with their actual sizes. Empty controls are unevaluable.
+
+## 4. Scores and comparisons
+
+For each target t, measure distances d0, dA, dB and dAB with no shortcuts, A only, B only and both. Require finite values and dAB ≤ min(dA,dB) ≤ max(dA,dB) ≤ d0. For any one fixed target list, sum over its rows with unit weight.
+
+| Statistic | Definition |
+|---|---|
+| Total steps saved S(X) | Σ(d0 − dX), for a single or a pair |
+| Interaction Δ per target | dA + dB − d0 − dAB |
+| Positive mass P and net mass N | Σ max(0,Δ) and Σ Δ = S(AB) − S(A) − S(B) |
+| Positive and net shares | P / S(AB) and N / S(AB) |
+| Individual-blindness gap | [S(W) − S(R)] / S(W), also report the raw difference |
+| Greedy gap | [S(W) − S(G)] / S(W), also report the raw difference |
+
+Undefined fractions are reported as missing and cannot pass. Compare integer products before rounding. For each pair record the full Δ histogram, the number of targets with dA = dB = d0 > dAB, each member's single rank, S(AB)/Σd0 and total targets. A positive Δ on one target does not establish low individual utility across the library.
+
+**Selection on T.** Rank singles by descending S. Resolve equal scores by ascending canonical key for all displayed rankings and pair choices. Select solely by total savings, never by interaction.
+
+* W is the highest-saving pair in the full selected pool.
+* R is the highest-saving pair among singles scoring at least as much as the sixth-ranked single. Include all cutoff ties. Log the top-four analogue as a sensitivity check only.
+* G is the highest-saving pair containing any single tied for first place. This gives sequential greedy its best possible first-step tie resolution.
+* Record the actual pair of the first two ranked singles and U, the **sum of their separate savings**. Report all ties for the maximum pair score. If an alternative winner is available to R or G, the corresponding gap is zero.
+
+**Test 1 • Hidden complementarity.** W must have S(W) > 0, positive share strictly above 15%, N > 0, and both gaps at least 5% of W's savings. This requires a strict win against both baselines. Report whether either member ranks in the bottom half using best tied rank > floor(pool size / 2). Be precise about the claim. Failing to find W within the top six does not imply both members are weak.
+
+**Test 2 • Stronger certificate.** Independently flag S(W) > U and report S(W) − U. Every pair with N ≤ 0 saves at most U on this same list. Clearing U is sufficient evidence of exceeding that bound. Missing it does not veto Test 1. A pair can clear U and still be easy to select.
+
+**Confirmation on H.** Commit W, the entire top-six-with-ties pair list and all greedy-eligible pairs from T before computing any H shortcut outcomes. Evaluate that same W against the best H score within each of those two frozen comparison lists. Recompute Test 1 on H using those scores for R and G. This gives each baseline the benefit of its best eligible pair on H. Recompute U from all single scores on H for Test 2. Never choose a replacement W from H. Report confirmation separately from selection.
+
+**Decision.** Proceed to a separate study of pair prediction only if **both exact families pass Test 1 on both T and H at 9 → 11**. With complete valid data, any other result stops that next stage under this protocol. Report isolated successes. Missing primary data, unresolved verification failures or premature inspection of H yield an inconclusive result. Neither controls nor the certificate can rescue a failed primary decision. The 15% share, 5% gap and two-family rule are proposed practical thresholds, without a statistical significance interpretation. A failed gate cannot establish absence of complementarity in general.
+
+## 5. Controls and cap sensitivity
+
+For the matched family, report the proportion of common targets whose base distance changes, Spearman correlation of pair savings with average ranks for ties (missing for a constant vector), and each presentation's W scored in the other. Report transfer loss as one minus transferred savings divided by the receiving presentation's maximum, missing if that maximum is zero. Give the signed net interaction in both presentations for each winner.
+
+For each bounded presentation including both matched IDs, choose the following **union** at M=9 after scoring T.
+
+1. First ten pairs by descending S and first ten by descending P, with the standard tie rule.
+2. W, R, G and the actual pair of top two singles. Include both presentations' winners for the matched family.
+3. Ten additional pairs from the remainder by hash, purpose `audit-<ID>` with the actual four-digit presentation ID. Take all if fewer remain.
+
+Re-evaluate that same union at both 11 and 13. Keep the original nine-node endpoints, target list, candidate identities and selection labels. Rebuild the base graph and all permitted instances at each cap under the same connectivity rule. Never refilter or resample. Recompute all four distances per row. Record baseline shrinkage and check that no distance increases. Keep targets even when their base cost falls. Compare against the **fixed** R and G from M=9. These checks cannot identify the global winner at larger caps.
+
+A bounded W passing Test 1 at 9 is called stable only if it still passes against the fixed comparators at **both** higher caps and retains at least 80% of each of S, P and N at 9 at each higher cap. Flag larger losses or failure of any condition as cap-sensitive. For other audited pairs tabulate the same three retention ratios where the initial value is positive. If either rerun is incomplete, mark stability unverified. Do not claim uncapped validity or change primary votes. Pause and report resource limits before requesting more compute.
+
+## 6. Verification and reporting
+
+* Before benchmark scoring, test both engines on synthetic fixtures covering substitution, nested contexts, joint renaming, reversal, subsumption, ties, global exclusions, boundary crossings and score arithmetic. Require the committed base census to reproduce at overlapping caps. Validate candidate proof replay and direct-edge filtering independently. Correct implementation defects with logged commits.
+* After selection and before opening H, have the independent reference implementation check all four distances on the first 20 distinct pair-target rows per setting by hash, purpose `verify-<ID>`, key `pair_key/target_key`, plus the maximum positive Δ row for each W if present (smallest target key on ties). Repeat for the scored confirmation rows after H is complete. Resolve every mismatch before interpretation. Do not share expected distances with the checker until it returns its values.
+* Publish in the private repository the frozen protocol and implementation commits, environment, commands, manifests, per-target distances, aggregate rankings, checks, cap audits, timing and exceptions. Record all settings including zero effects. Report primary T and H outcomes separately, then smaller exact runs, matched transfer and bounded controls. No pooling across presentations.
+* Freeze by a separate dated commit after review. Record any later change with reason, timing and which results were visible. Changed analyses after inspecting outcomes are exploratory. This draft authorizes no benchmark run.
