@@ -20,12 +20,24 @@ int main(int argc,char** argv) {
     int c=stoi(argv[3]);
     bool exact=id=="0038" || id=="1461";
     bool fresh=mode=="fresh";
-    if((!fresh && mode!="pool") || (fresh && !(exact && c==11)) ||
+    if((!fresh && mode!="pool") || (fresh && !(c==9 || (exact && c==11))) ||
        (!fresh && c!=7 && !(exact && c==9))) return 2;
     auto rules=theories().at(id);
     Universe u(c);
     auto g=u.graph(rules);
     Search bfs(g.size());
+    unordered_set<Edge> closed;
+    if(fresh) {
+        Components reach(g);
+        Instances inst(u,g,reach);
+        string key;
+        while(cin>>key) {
+            auto sep=key.find('=');
+            if(sep==string::npos) throw invalid_argument("invalid identity");
+            for(auto e:inst.compute({key.substr(0,sep),key.substr(sep+1)})) closed.insert(e);
+        }
+        if(closed.empty()) throw logic_error("missing or empty pool");
+    }
     Universe dest(fresh?1:c+2);
     auto graph=dest.graph(rules);
     Components cc(graph);
@@ -40,7 +52,7 @@ int main(int argc,char** argv) {
             if(bfs.d[t]<2 || a>b || (fresh && int(b.size())!=c)) continue;
             string key=a+"="+b;
             if(canonical(a,b)!=key) continue;
-            if(fresh){ cout<<key<<','<<bfs.d[t]<<'\n'; continue; }
+            if(fresh){ cout<<key<<','<<bfs.d[t]<<','<<closed.count(edge(s,t))<<'\n'; continue; }
             auto edges=instances.compute({a,b});
             if(exact && !instances.rejected.empty()) throw logic_error("exact crossing");
             all.push_back({key,shortest(u,g,bfs,t),int(a.size()+b.size()),bfs.d[t],

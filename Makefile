@@ -24,3 +24,7 @@ build/instances-test: tests/instances.cpp src/instances.hpp src/search.hpp src/r
 test-instances: build/instances-test
 	./build/instances-test
 test: test-instances
+
+.PHONY: manifests
+manifests: build/prepare
+	python3 src/manifests.py
