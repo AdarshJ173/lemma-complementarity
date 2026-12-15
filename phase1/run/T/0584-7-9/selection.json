@@ -1,0 +1,50 @@
+{
+  "G": "***xyxx=*xy+*x*xx=*xx",
+  "G_list": [
+    "***xxxx=*x*x*xx+*x*xx=*xx",
+    "***xxxy=***xxyy+*x*xx=*xx",
+    "***xxxy=**y*xyy+*x*xx=*xx",
+    "***xxxy=*y**xyx+*x*xx=*xx",
+    "***xxxy=*y*xy+*x*xx=*xx",
+    "***xxyy=**x*xxy+*x*xx=*xx",
+    "***xxyy=**xxy+*x*xx=*xx",
+    "***xxyy=*y**xyx+*x*xx=*xx",
+    "***xxyy=*y*xy+*x*xx=*xx",
+    "***xyxx=*xy+*x*xx=*xx",
+    "**x*xxx=*xx+*x*xx=*xx",
+    "**x*xxy=**y*xyy+*x*xx=*xx",
+    "**x*xxy=*y**xyx+*x*xx=*xx",
+    "**x*xxy=*y*xy+*x*xx=*xx",
+    "**x*yxx=**yyx+*x*xx=*xx",
+    "**x*yyx=*x*y*yy+*x*xx=*xx",
+    "**x*yzx=*x**yzy+*x*xx=*xx",
+    "**xxx=*x*x*xx+*x*xx=*xx",
+    "**xxy=*y**xyx+*x*xx=*xx",
+    "*x**xxx=*xx+*x*xx=*xx",
+    "*x*x*xx=*xx+*x*xx=*xx"
+  ],
+  "R": "***xyxx=*xy+*x*xx=*xx",
+  "R_list": [
+    "***xyxx=*xy+**x*yxx=**yyx",
+    "***xyxx=*xy+**xxy=*y**xyx",
+    "***xyxx=*xy+*x**xxx=*xx",
+    "***xyxx=*xy+*x*x*xx=*xx",
+    "***xyxx=*xy+*x*xx=*xx",
+    "**x*yxx=**yyx+**xxy=*y**xyx",
+    "**x*yxx=**yyx+*x**xxx=*xx",
+    "**x*yxx=**yyx+*x*x*xx=*xx",
+    "**x*yxx=**yyx+*x*xx=*xx",
+    "**xxy=*y**xyx+*x**xxx=*xx",
+    "**xxy=*y**xyx+*x*x*xx=*xx",
+    "**xxy=*y**xyx+*x*xx=*xx",
+    "*x**xxx=*xx+*x*x*xx=*xx",
+    "*x**xxx=*xx+*x*xx=*xx",
+    "*x*x*xx=*xx+*x*xx=*xx"
+  ],
+  "W": "***xyxx=*xy+*x*xx=*xx",
+  "ties": [
+    "***xyxx=*xy+*x*xx=*xx"
+  ],
+  "top2": "**xxy=*y**xyx+*x*xx=*xx",
+  "top4": "***xyxx=*xy+*x*xx=*xx"
+}

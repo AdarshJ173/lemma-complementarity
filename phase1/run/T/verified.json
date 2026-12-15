@@ -1,0 +1,20 @@
+{
+  "executable_sha256": "3f6c9b574d15a77a6a2264fa6e28c73cda703bafefae343e30e3e96ec51d6784",
+  "implementation": "0eddc31606a40c4058accde715ed983cfd2ca2ca",
+  "measure_seconds": {
+    "0038-7-9": 0.3266,
+    "0038-9-11": 2.1181,
+    "0218-7-9": 0.9789,
+    "0584-7-9": 0.0492,
+    "0600-7-9": 1.3549,
+    "1109-7-9": 0.7739,
+    "1146-7-9": 0.9423,
+    "1461-7-9": 0.3894,
+    "1461-9-11": 2.5316
+  },
+  "queries_sha256": "37230d015c4f7a39b568c6903a4453914c741d8f16d774e4dadd1a50b91792ac",
+  "reference_sha256": "80b7bb43eff21467e285c488cc4bf04bad9e88e0166ab57e3c24f922ffaa49b8",
+  "rows": 188,
+  "status": "matched",
+  "total_seconds": 32.539
+}
