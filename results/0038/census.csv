@@ -1,0 +1,4 @@
+cap,vertices,edges,components,largest,diameter,finite_pairs,depth2_3,depth4_6,depth7_12,depth13plus
+7,471,501,69,30,15,3036,190,152,77,13
+9,3873,6279,123,168,17,180381,5346,11874,9986,1895
+11,34491,74634,198,1260,21,12180558,,,,
