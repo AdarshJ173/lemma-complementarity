@@ -25,6 +25,8 @@ Nothing here runs the research sweep or looks for synergy in any benchmark.
 | `scripts/toy_delta.py` | Task 3 pitfall 4: complementarity on the toy associativity theory only |
 | `results/` | Raw outputs (JSON, CSV, logs) from the runs reported in `FINDINGS.md` |
 | `FINDINGS.md` | Results, issues, counterexamples; verified vs expected vs untested |
+| `check_phase1.py`, `phase1check/` | Blind Phase 1 checker (distances, proofs, direct) and frozen-rule arithmetic; see `PHASE1_CHECKER.md` |
+| `tests/test_phase1_*.py` | 55 tests for the Phase 1 checker and synthetic gold cases for the frozen rules |
 
 ## Conventions (as implemented)
 

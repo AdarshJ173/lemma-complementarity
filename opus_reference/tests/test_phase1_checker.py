@@ -120,6 +120,16 @@ class TestEdges(unittest.TestCase):
                 self.assertEqual(mine, build_edges(
                     [infix_eq(e) for e in THEORY_TEXT[tid]], U), (tid, cap))
 
+    def test_base_edges_equal_reference_engine_caps_9_and_11(self):
+        for tid in THEORIES:
+            mine, U = self._edges(tid, 9, T11)
+            self.assertEqual(mine, build_edges(
+                [infix_eq(e) for e in THEORY_TEXT[tid]], U), tid)
+        for tid in ('0038', '0600', '0584'):
+            mine, U = self._edges(tid, 11, T11)
+            self.assertEqual(mine, build_edges(
+                [infix_eq(e) for e in THEORY_TEXT[tid]], U), tid)
+
     def test_symmetry(self):
         rw = Rewriter(T11, 9, THEORIES['0584'])
         for u in range(T11.n):
@@ -226,6 +236,44 @@ class TestDistancesAgainstOracle(unittest.TestCase):
                     self.assertEqual(g.distance(s, t, rw),
                                      -1 if v == float('inf') else v,
                                      (tid, k, m))
+
+
+class TestDistancesAgainstReferenceAtCap9(unittest.TestCase):
+    """Lemma overlays at cap 9 against BFS on box-certified edge sets from
+    the separate opus_ref engine."""
+
+    def test_rows(self):
+        from opus_ref.graph import bfs
+        rnd = random.Random(38)
+        cap = 9
+        U = Universe(cap)
+        for tid in ('0038', '0600', '0584'):
+            eqs = [infix_eq(e) for e in THEORY_TEXT[tid]]
+            base = build_edges(eqs, U)
+            g = graph(tid, cap)
+            lem = [(infix('x*(x*y)'), infix('(x*x)*y')),
+                   (infix('(x*x)*y'), infix('y*(x*y)')),
+                   (infix('x*(x*(x*x))'), infix('(x*x)*(x*x)'))]
+            rws = [g.lemma_rewriter(k, lem[k]) for k in range(3)]
+            adjs = {}
+            for combo in [(0,), (1,), (2,), (0, 1), (1, 2), (0, 2)]:
+                e, _, _ = augmented_edges(base, [lem[k] for k in combo], U,
+                                          'box_certified')
+                adjs[combo] = adjacency(len(U), e)
+            badj = adjacency(len(U), base)
+            nine = [i for i in range(len(U)) if U.size[i] >= 7]
+            for _ in range(8):
+                i = rnd.choice(nine)
+                ref0 = bfs(badj, i)
+                refs = {c: bfs(a, i) for c, a in adjs.items()}
+                s = T11.intern(U.terms[i])
+                for j in rnd.sample(nine, 6):
+                    t = T11.intern(U.terms[j])
+                    self.assertEqual(g.distance(s, t), ref0[j])
+                    for c, r in refs.items():
+                        self.assertEqual(
+                            g.distance(s, t, tuple(rws[k] for k in c)),
+                            r[j], (tid, c))
 
 
 # ====================================================================== CLI
