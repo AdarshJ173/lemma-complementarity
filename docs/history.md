@@ -19,3 +19,13 @@ The user wanted one consequential, original direction inspired by a viral accoun
 ## Working constraints
 
 Keep the private record updated at each small milestone. Use local CPU first. Pause if external resources or a research decision are required. Any future Gemini Neon consultation goes via a copyable user prompt, never automatic transmission.
+
+## Review before Phase 1
+
+The pilot at `88947b0` exposed base distances and candidate depths. [Opus's separate verification branch](https://github.com/AdarshJ173/lemma-complementarity/tree/28bf319e63839392988da4ea5c191de7dabcd485/opus_reference) preserves the Python reference, report and raw tables. All 140 common summary entries and 215 distance counts at caps 7 and 9 agreed. Two depth counts and the 0584 target count had been seen in advance. No paired shortcut outcomes from these seven presentations informed the draft.
+
+* In the separate associativity toy, the reference implementation skipped cases where both lemmas added nothing locally. Including them gives 2,950 positives in 9,010,365 cases. With base distance at most three, positive interaction forces distances (3,3,3,2). The toy cannot establish prevalence on longer proofs.
+* A shortcut can join different bounded components even if its underlying equation is valid. Proving at 7 and applying at 9 avoided those crossings in the reference audit. Prices of paths can still depend on the cap. Only 0038 and 1461 preserve all variable counts.
+* 0218 and 1109 encode the same equations. Each changed axiom follows from the other presentation in two steps without exceeding the larger endpoint size. Use them to compare proof costs on identical inputs.
+* A specialized lemma can score higher on interaction than its generalization while saving no more total steps. Use undominated candidates and fixed targets for proof length. Search effort is a different outcome.
+* The final review requested a practical comparison with strong selection rules and a separate sufficient certificate against all pairs with nonpositive net interaction. A certificate alone does not show the pair was hard to identify.
