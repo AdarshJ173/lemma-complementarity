@@ -1,0 +1,731 @@
+{
+  "***xxxy=**xy*yy+**x*yyz=**x*yzy": {
+    "N": 49,
+    "P": 77,
+    "S": 386,
+    "bottom_half": true,
+    "compression": 0.07522900019489379,
+    "hidden": 24,
+    "histogram": {
+      "-2": 7,
+      "-1": 14,
+      "0": 431,
+      "1": 26,
+      "2": 13,
+      "3": 3,
+      "4": 4
+    },
+    "net_share": 0.12694300518134716,
+    "pair": "***xxxy=**xy*yy+**x*yyz=**x*yzy",
+    "positive_share": 0.19948186528497408,
+    "ranks": [
+      17,
+      11
+    ],
+    "targets": 498
+  },
+  "***xxxy=**y*xyx+**xy*xx=**yx*yy": {
+    "N": -33,
+    "P": 10,
+    "S": 131,
+    "bottom_half": true,
+    "compression": 0.02553108555837069,
+    "hidden": 6,
+    "histogram": {
+      "-4": 4,
+      "-3": 4,
+      "-2": 3,
+      "-1": 9,
+      "0": 472,
+      "1": 3,
+      "2": 2,
+      "3": 1
+    },
+    "net_share": -0.25190839694656486,
+    "pair": "***xxxy=**y*xyx+**xy*xx=**yx*yy",
+    "positive_share": 0.07633587786259542,
+    "ranks": [
+      26,
+      26
+    ],
+    "targets": 498
+  },
+  "***xxxy=**yx*xy+**xx*yz=**yx*zx": {
+    "N": -17,
+    "P": 3,
+    "S": 238,
+    "bottom_half": true,
+    "compression": 0.04638472032742155,
+    "hidden": 1,
+    "histogram": {
+      "-2": 1,
+      "-1": 18,
+      "0": 476,
+      "1": 3
+    },
+    "net_share": -0.07142857142857142,
+    "pair": "***xxxy=**yx*xy+**xx*yz=**yx*zx",
+    "positive_share": 0.012605042016806723,
+    "ranks": [
+      23,
+      16
+    ],
+    "targets": 498
+  },
+  "***xxyy=**y*xxx+***xxyz=***yxzy": {
+    "N": -37,
+    "P": 11,
+    "S": 730,
+    "bottom_half": true,
+    "compression": 0.1422724615084779,
+    "hidden": 2,
+    "histogram": {
+      "-3": 6,
+      "-2": 7,
+      "-1": 16,
+      "0": 462,
+      "1": 3,
+      "2": 4
+    },
+    "net_share": -0.050684931506849315,
+    "pair": "***xxyy=**y*xxx+***xxyz=***yxzy",
+    "positive_share": 0.015068493150684932,
+    "ranks": [
+      26,
+      5
+    ],
+    "targets": 498
+  },
+  "***xxyz=***xzyy+***xyzy=**zx*yz": {
+    "N": -397,
+    "P": 24,
+    "S": 1143,
+    "bottom_half": false,
+    "compression": 0.22276359384135647,
+    "hidden": 10,
+    "histogram": {
+      "-4": 8,
+      "-3": 21,
+      "-2": 98,
+      "-1": 130,
+      "0": 218,
+      "1": 22,
+      "2": 1
+    },
+    "net_share": -0.347331583552056,
+    "pair": "***xxyz=***xzyy+***xyzy=**zx*yz",
+    "positive_share": 0.02099737532808399,
+    "ranks": [
+      2,
+      1
+    ],
+    "targets": 498
+  },
+  "***xxyz=***xzyy+***xyzz=**y*xzx": {
+    "N": -305,
+    "P": 22,
+    "S": 1078,
+    "bottom_half": false,
+    "compression": 0.2100954979536153,
+    "hidden": 7,
+    "histogram": {
+      "-4": 2,
+      "-3": 12,
+      "-2": 73,
+      "-1": 137,
+      "0": 255,
+      "1": 16,
+      "2": 3
+    },
+    "net_share": -0.2829313543599258,
+    "pair": "***xxyz=***xzyy+***xyzz=**y*xzx",
+    "positive_share": 0.02040816326530612,
+    "ranks": [
+      2,
+      7
+    ],
+    "targets": 498
+  },
+  "***xxyz=***yxzy+***xyzy=**zx*yz": {
+    "N": -382,
+    "P": 10,
+    "S": 1089,
+    "bottom_half": false,
+    "compression": 0.21223932956538685,
+    "hidden": 2,
+    "histogram": {
+      "-4": 8,
+      "-3": 15,
+      "-2": 77,
+      "-1": 161,
+      "0": 227,
+      "1": 10
+    },
+    "net_share": -0.3507805325987144,
+    "pair": "***xxyz=***yxzy+***xyzy=**zx*yz",
+    "positive_share": 0.009182736455463728,
+    "ranks": [
+      5,
+      1
+    ],
+    "targets": 498
+  },
+  "***xxyz=***yxzy+***xyzz=**y*xzx": {
+    "N": -231,
+    "P": 27,
+    "S": 1083,
+    "bottom_half": false,
+    "compression": 0.2110699668680569,
+    "hidden": 7,
+    "histogram": {
+      "-4": 2,
+      "-3": 9,
+      "-2": 36,
+      "-1": 151,
+      "0": 279,
+      "1": 15,
+      "2": 6
+    },
+    "net_share": -0.21329639889196675,
+    "pair": "***xxyz=***yxzy+***xyzz=**y*xzx",
+    "positive_share": 0.024930747922437674,
+    "ranks": [
+      5,
+      7
+    ],
+    "targets": 498
+  },
+  "***xyxy=**yx*yy+**x*yzx=**yz*xy": {
+    "N": -85,
+    "P": 6,
+    "S": 528,
+    "bottom_half": true,
+    "compression": 0.10290391736503605,
+    "hidden": 5,
+    "histogram": {
+      "-4": 6,
+      "-3": 5,
+      "-2": 11,
+      "-1": 30,
+      "0": 440,
+      "1": 6
+    },
+    "net_share": -0.16098484848484848,
+    "pair": "***xyxy=**yx*yy+**x*yzx=**yz*xy",
+    "positive_share": 0.011363636363636364,
+    "ranks": [
+      21,
+      8
+    ],
+    "targets": 498
+  },
+  "***xyyx=**xy*xx+**x*yzx=**yz*xy": {
+    "N": -80,
+    "P": 7,
+    "S": 532,
+    "bottom_half": true,
+    "compression": 0.10368349249658936,
+    "hidden": 3,
+    "histogram": {
+      "-4": 8,
+      "-3": 5,
+      "-2": 4,
+      "-1": 32,
+      "0": 443,
+      "1": 5,
+      "2": 1
+    },
+    "net_share": -0.15037593984962405,
+    "pair": "***xyyx=**xy*xx+**x*yzx=**yz*xy",
+    "positive_share": 0.013157894736842105,
+    "ranks": [
+      22,
+      8
+    ],
+    "targets": 498
+  },
+  "***xyyy=**x*yxx+**x*xyz=**yz*yx": {
+    "N": -9,
+    "P": 5,
+    "S": 320,
+    "bottom_half": true,
+    "compression": 0.06236601052426428,
+    "hidden": 2,
+    "histogram": {
+      "-1": 14,
+      "0": 479,
+      "1": 5
+    },
+    "net_share": -0.028125,
+    "pair": "***xyyy=**x*yxx+**x*xyz=**yz*yx",
+    "positive_share": 0.015625,
+    "ranks": [
+      20,
+      10
+    ],
+    "targets": 498
+  },
+  "***xyyz=**z*yyx+***xyzx=**z*yyx": {
+    "N": 97,
+    "P": 122,
+    "S": 916,
+    "bottom_half": true,
+    "compression": 0.17852270512570648,
+    "hidden": 56,
+    "histogram": {
+      "-1": 25,
+      "0": 360,
+      "1": 105,
+      "2": 7,
+      "3": 1
+    },
+    "net_share": 0.10589519650655022,
+    "pair": "***xyyz=**z*yyx+***xyzx=**z*yyx",
+    "positive_share": 0.1331877729257642,
+    "ranks": [
+      30,
+      3
+    ],
+    "targets": 498
+  },
+  "***xyyz=**z*yyx+***xyzy=**zx*yz": {
+    "N": 63,
+    "P": 92,
+    "S": 923,
+    "bottom_half": true,
+    "compression": 0.17988696160592477,
+    "hidden": 17,
+    "histogram": {
+      "-1": 29,
+      "0": 381,
+      "1": 84,
+      "2": 4
+    },
+    "net_share": 0.06825568797399784,
+    "pair": "***xyyz=**z*yyx+***xyzy=**zx*yz",
+    "positive_share": 0.09967497291440953,
+    "ranks": [
+      30,
+      1
+    ],
+    "targets": 498
+  },
+  "***xyyz=**z*yyx+**xy*zy=**yz*xx": {
+    "N": 30,
+    "P": 64,
+    "S": 812,
+    "bottom_half": true,
+    "compression": 0.1582537517053206,
+    "hidden": 17,
+    "histogram": {
+      "-1": 34,
+      "0": 403,
+      "1": 58,
+      "2": 3
+    },
+    "net_share": 0.03694581280788178,
+    "pair": "***xyyz=**z*yyx+**xy*zy=**yz*xx",
+    "positive_share": 0.07881773399014778,
+    "ranks": [
+      30,
+      4
+    ],
+    "targets": 498
+  },
+  "***xyzx=**z*yyx+***xyzy=**zx*yz": {
+    "N": -333,
+    "P": 19,
+    "S": 1198,
+    "bottom_half": false,
+    "compression": 0.2334827519002144,
+    "hidden": 3,
+    "histogram": {
+      "-5": 1,
+      "-4": 7,
+      "-3": 18,
+      "-2": 66,
+      "-1": 133,
+      "0": 257,
+      "1": 13,
+      "2": 3
+    },
+    "net_share": -0.27796327212020033,
+    "pair": "***xyzx=**z*yyx+***xyzy=**zx*yz",
+    "positive_share": 0.015859766277128547,
+    "ranks": [
+      3,
+      1
+    ],
+    "targets": 498
+  },
+  "***xyzx=**z*yyx+***xyzz=**y*xzx": {
+    "N": -208,
+    "P": 53,
+    "S": 1166,
+    "bottom_half": false,
+    "compression": 0.22724615084778796,
+    "hidden": 10,
+    "histogram": {
+      "-4": 2,
+      "-3": 13,
+      "-2": 54,
+      "-1": 106,
+      "0": 278,
+      "1": 39,
+      "2": 4,
+      "3": 2
+    },
+    "net_share": -0.1783876500857633,
+    "pair": "***xyzx=**z*yyx+***xyzz=**y*xzx",
+    "positive_share": 0.045454545454545456,
+    "ranks": [
+      3,
+      7
+    ],
+    "targets": 498
+  },
+  "***xyzx=**z*yyx+**x*yxz=**y*xzz": {
+    "N": -276,
+    "P": 31,
+    "S": 1116,
+    "bottom_half": false,
+    "compression": 0.21750146170337167,
+    "hidden": 12,
+    "histogram": {
+      "-5": 1,
+      "-4": 6,
+      "-3": 19,
+      "-2": 62,
+      "-1": 97,
+      "0": 287,
+      "1": 21,
+      "2": 5
+    },
+    "net_share": -0.24731182795698925,
+    "pair": "***xyzx=**z*yyx+**x*yxz=**y*xzz",
+    "positive_share": 0.027777777777777776,
+    "ranks": [
+      3,
+      6
+    ],
+    "targets": 498
+  },
+  "***xyzx=**z*yyx+**x*yyz=**x*yzy": {
+    "N": 70,
+    "P": 139,
+    "S": 1005,
+    "bottom_half": false,
+    "compression": 0.19586825180276748,
+    "hidden": 45,
+    "histogram": {
+      "-3": 2,
+      "-2": 15,
+      "-1": 33,
+      "0": 324,
+      "1": 109,
+      "2": 15
+    },
+    "net_share": 0.06965174129353234,
+    "pair": "***xyzx=**z*yyx+**x*yyz=**x*yzy",
+    "positive_share": 0.1383084577114428,
+    "ranks": [
+      3,
+      11
+    ],
+    "targets": 498
+  },
+  "***xyzx=**z*yyx+**xy*zy=**yz*xx": {
+    "N": -328,
+    "P": 44,
+    "S": 1125,
+    "bottom_half": false,
+    "compression": 0.21925550574936659,
+    "hidden": 13,
+    "histogram": {
+      "-5": 1,
+      "-4": 6,
+      "-3": 32,
+      "-2": 75,
+      "-1": 97,
+      "0": 249,
+      "1": 33,
+      "2": 4,
+      "3": 1
+    },
+    "net_share": -0.29155555555555557,
+    "pair": "***xyzx=**z*yyx+**xy*zy=**yz*xx",
+    "positive_share": 0.03911111111111111,
+    "ranks": [
+      3,
+      4
+    ],
+    "targets": 498
+  },
+  "***xyzy=**xy*yz+***xyzy=**zx*yz": {
+    "N": 11,
+    "P": 86,
+    "S": 960,
+    "bottom_half": false,
+    "compression": 0.18709803157279284,
+    "hidden": 27,
+    "histogram": {
+      "-3": 1,
+      "-2": 4,
+      "-1": 64,
+      "0": 346,
+      "1": 80,
+      "2": 3
+    },
+    "net_share": 0.011458333333333333,
+    "pair": "***xyzy=**xy*yz+***xyzy=**zx*yz",
+    "positive_share": 0.08958333333333333,
+    "ranks": [
+      14,
+      1
+    ],
+    "targets": 498
+  },
+  "***xyzy=**zx*yz+***xyzz=**y*xzx": {
+    "N": -286,
+    "P": 31,
+    "S": 1129,
+    "bottom_half": false,
+    "compression": 0.2200350808809199,
+    "hidden": 9,
+    "histogram": {
+      "-5": 2,
+      "-4": 2,
+      "-3": 22,
+      "-2": 63,
+      "-1": 107,
+      "0": 277,
+      "1": 19,
+      "2": 6
+    },
+    "net_share": -0.2533215234720992,
+    "pair": "***xyzy=**zx*yz+***xyzz=**y*xzx",
+    "positive_share": 0.02745792736935341,
+    "ranks": [
+      1,
+      7
+    ],
+    "targets": 498
+  },
+  "***xyzy=**zx*yz+**x*yzy=**yx*zy": {
+    "N": 84,
+    "P": 134,
+    "S": 964,
+    "bottom_half": true,
+    "compression": 0.18787760670434614,
+    "hidden": 41,
+    "histogram": {
+      "-2": 3,
+      "-1": 44,
+      "0": 358,
+      "1": 54,
+      "2": 37,
+      "3": 2
+    },
+    "net_share": 0.08713692946058091,
+    "pair": "***xyzy=**zx*yz+**x*yzy=**yx*zy",
+    "positive_share": 0.13900414937759337,
+    "ranks": [
+      1,
+      24
+    ],
+    "targets": 498
+  },
+  "***xyzy=**zx*yz+**xy*zy=**yz*xx": {
+    "N": -362,
+    "P": 37,
+    "S": 1132,
+    "bottom_half": false,
+    "compression": 0.22061976222958488,
+    "hidden": 10,
+    "histogram": {
+      "-5": 1,
+      "-4": 6,
+      "-3": 39,
+      "-2": 62,
+      "-1": 129,
+      "0": 233,
+      "1": 20,
+      "2": 7,
+      "3": 1
+    },
+    "net_share": -0.3197879858657244,
+    "pair": "***xyzy=**zx*yz+**xy*zy=**yz*xx",
+    "positive_share": 0.03268551236749117,
+    "ranks": [
+      1,
+      4
+    ],
+    "targets": 498
+  },
+  "***xyzz=**y*xzx+**x*yyy=**xx*yy": {
+    "N": -48,
+    "P": 5,
+    "S": 661,
+    "bottom_half": true,
+    "compression": 0.12882479048918338,
+    "hidden": 1,
+    "histogram": {
+      "-3": 4,
+      "-2": 11,
+      "-1": 19,
+      "0": 460,
+      "1": 3,
+      "2": 1
+    },
+    "net_share": -0.07261724659606657,
+    "pair": "***xyzz=**y*xzx+**x*yyy=**xx*yy",
+    "positive_share": 0.007564296520423601,
+    "ranks": [
+      7,
+      29
+    ],
+    "targets": 498
+  },
+  "***xyzz=**y*xzx+**x*yyz=**x*yzy": {
+    "N": 170,
+    "P": 224,
+    "S": 989,
+    "bottom_half": false,
+    "compression": 0.19274995127655428,
+    "hidden": 39,
+    "histogram": {
+      "-3": 1,
+      "-2": 10,
+      "-1": 31,
+      "0": 314,
+      "1": 75,
+      "2": 56,
+      "3": 7,
+      "4": 4
+    },
+    "net_share": 0.1718907987866532,
+    "pair": "***xyzz=**y*xzx+**x*yyz=**x*yzy",
+    "positive_share": 0.22649140546006066,
+    "ranks": [
+      7,
+      11
+    ],
+    "targets": 498
+  },
+  "***xyzz=**y*xzx+**x*yzy=**yx*zy": {
+    "N": 78,
+    "P": 111,
+    "S": 801,
+    "bottom_half": true,
+    "compression": 0.15610992009354901,
+    "hidden": 29,
+    "histogram": {
+      "-2": 2,
+      "-1": 29,
+      "0": 383,
+      "1": 58,
+      "2": 25,
+      "3": 1
+    },
+    "net_share": 0.09737827715355805,
+    "pair": "***xyzz=**y*xzx+**x*yzy=**yx*zy",
+    "positive_share": 0.13857677902621723,
+    "ranks": [
+      7,
+      24
+    ],
+    "targets": 498
+  },
+  "**x*xyx=**yx*yy+**xx*yz=**yx*zx": {
+    "N": -9,
+    "P": 12,
+    "S": 303,
+    "bottom_half": false,
+    "compression": 0.059052816215162736,
+    "hidden": 8,
+    "histogram": {
+      "-2": 2,
+      "-1": 17,
+      "0": 467,
+      "1": 12
+    },
+    "net_share": -0.0297029702970297,
+    "pair": "**x*xyx=**yx*yy+**xx*yz=**yx*zx",
+    "positive_share": 0.039603960396039604,
+    "ranks": [
+      15,
+      16
+    ],
+    "targets": 498
+  },
+  "**x*xyz=**yx*zx+**x*yyy=**xy*xx": {
+    "N": -18,
+    "P": 11,
+    "S": 468,
+    "bottom_half": true,
+    "compression": 0.0912102903917365,
+    "hidden": 5,
+    "histogram": {
+      "-2": 7,
+      "-1": 15,
+      "0": 467,
+      "1": 7,
+      "2": 2
+    },
+    "net_share": -0.038461538461538464,
+    "pair": "**x*xyz=**yx*zx+**x*yyy=**xy*xx",
+    "positive_share": 0.023504273504273504,
+    "ranks": [
+      9,
+      25
+    ],
+    "targets": 498
+  },
+  "**x*yxz=**y*xzz+**xx*yz=**zx*xy": {
+    "N": -37,
+    "P": 37,
+    "S": 795,
+    "bottom_half": false,
+    "compression": 0.15494055739621906,
+    "hidden": 15,
+    "histogram": {
+      "-2": 11,
+      "-1": 52,
+      "0": 401,
+      "1": 31,
+      "2": 3
+    },
+    "net_share": -0.04654088050314465,
+    "pair": "**x*yxz=**y*xzz+**xx*yz=**zx*xy",
+    "positive_share": 0.04654088050314465,
+    "ranks": [
+      6,
+      12
+    ],
+    "targets": 498
+  },
+  "**xx*yz=**yx*zx+**xy*zy=**yz*xx": {
+    "N": 114,
+    "P": 166,
+    "S": 977,
+    "bottom_half": false,
+    "compression": 0.19041122588189438,
+    "hidden": 31,
+    "histogram": {
+      "-2": 11,
+      "-1": 30,
+      "0": 338,
+      "1": 74,
+      "2": 43,
+      "3": 2
+    },
+    "net_share": 0.11668372569089049,
+    "pair": "**xx*yz=**yx*zx+**xy*zy=**yz*xx",
+    "positive_share": 0.1699078812691914,
+    "ranks": [
+      16,
+      4
+    ],
+    "targets": 498
+  }
+}
