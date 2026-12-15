@@ -1,0 +1,7 @@
+0038 **xxy **xyx **xyz *x*zy
+1461 **xyy *y*yx **xyz **yzx
+0218 **xxy **yxy **xyz *x*zy
+0600 **xxy *y*xy **xyz **yzx
+1109 **xyx *y*xy **xyz *x*zy
+1146 **xyx *y*yx **xyz **yzx
+0584 **xxy *y*xy **xyx *xy
