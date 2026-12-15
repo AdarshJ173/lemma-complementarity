@@ -1,0 +1,24 @@
+{
+  "0218": {
+    "W": "**xx*yz=*z**yxz+*x**yzx=*x*y*zx",
+    "home_net": 94,
+    "home_savings": 822,
+    "loss": 0.0,
+    "receiver_optimum": 848,
+    "transferred": 848,
+    "transferred_net": 23
+  },
+  "1109": {
+    "W": "**xx*yz=*z**yxz+*x**yzx=*x*y*zx",
+    "home_net": 23,
+    "home_savings": 848,
+    "loss": 0.0,
+    "receiver_optimum": 822,
+    "transferred": 822,
+    "transferred_net": 94
+  },
+  "base_changed": 322,
+  "proportion": 0.647887323943662,
+  "spearman": 0.9275093481531866,
+  "total": 497
+}
