@@ -1,0 +1,519 @@
+{
+ "box_audit": [
+  {
+   "theory": "0038",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 7,
+   "cap": 9,
+   "candidate_lemma_classes": 519,
+   "lemmas_adding_no_edges": 87,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 432,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 33.73
+  },
+  {
+   "theory": "0038",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 9,
+   "candidate_lemma_classes": 519,
+   "lemmas_adding_no_edges": 87,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 432,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 34.53
+  },
+  {
+   "theory": "0038",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 7,
+   "candidate_lemma_classes": 519,
+   "lemmas_adding_no_edges": 87,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 432,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 3.93
+  },
+  {
+   "theory": "1461",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 7,
+   "cap": 9,
+   "candidate_lemma_classes": 441,
+   "lemmas_adding_no_edges": 86,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 355,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 27.62
+  },
+  {
+   "theory": "1461",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 9,
+   "candidate_lemma_classes": 441,
+   "lemmas_adding_no_edges": 86,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 355,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 28.89
+  },
+  {
+   "theory": "1461",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 7,
+   "candidate_lemma_classes": 441,
+   "lemmas_adding_no_edges": 86,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 355,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 3.58
+  },
+  {
+   "theory": "0218",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 7,
+   "cap": 9,
+   "candidate_lemma_classes": 684,
+   "lemmas_adding_no_edges": 82,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 602,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 44.75
+  },
+  {
+   "theory": "0218",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 9,
+   "candidate_lemma_classes": 684,
+   "lemmas_adding_no_edges": 82,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 602,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 45.16
+  },
+  {
+   "theory": "0218",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 7,
+   "candidate_lemma_classes": 684,
+   "lemmas_adding_no_edges": 82,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 602,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 5.6
+  },
+  {
+   "theory": "0600",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 7,
+   "cap": 9,
+   "candidate_lemma_classes": 628,
+   "lemmas_adding_no_edges": 81,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 547,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 40.33
+  },
+  {
+   "theory": "0600",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 9,
+   "candidate_lemma_classes": 2210,
+   "lemmas_adding_no_edges": 81,
+   "lemmas_with_box_crossing_instances": 1582,
+   "box_crossing_instance_edges": 89478,
+   "distinct_nonempty_added_edge_sets": 2129,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": {
+    "lemma": [
+     "((x*x)*x)*x",
+     "x*((x*x)*x)"
+    ],
+    "lemma_distance_in_proof_box": 5,
+    "instance": [
+     "x*(((x*x)*x)*x)",
+     "x*(x*((x*x)*x))"
+    ]
+   },
+   "seconds": 152.39
+  },
+  {
+   "theory": "0600",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 7,
+   "candidate_lemma_classes": 2210,
+   "lemmas_adding_no_edges": 81,
+   "lemmas_with_box_crossing_instances": 1582,
+   "box_crossing_instance_edges": 17289,
+   "distinct_nonempty_added_edge_sets": 2129,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": {
+    "lemma": [
+     "((x*x)*x)*x",
+     "x*((x*x)*x)"
+    ],
+    "lemma_distance_in_proof_box": 5,
+    "instance": [
+     "((x*x)*x)*x",
+     "x*((x*x)*x)"
+    ]
+   },
+   "seconds": 16.34
+  },
+  {
+   "theory": "1109",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 7,
+   "cap": 9,
+   "candidate_lemma_classes": 684,
+   "lemmas_adding_no_edges": 82,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 602,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 44.8
+  },
+  {
+   "theory": "1109",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 9,
+   "candidate_lemma_classes": 684,
+   "lemmas_adding_no_edges": 82,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 602,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 47.44
+  },
+  {
+   "theory": "1109",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 7,
+   "candidate_lemma_classes": 684,
+   "lemmas_adding_no_edges": 82,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 602,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 5.8
+  },
+  {
+   "theory": "1146",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 7,
+   "cap": 9,
+   "candidate_lemma_classes": 628,
+   "lemmas_adding_no_edges": 81,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 547,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 38.71
+  },
+  {
+   "theory": "1146",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 9,
+   "candidate_lemma_classes": 1865,
+   "lemmas_adding_no_edges": 81,
+   "lemmas_with_box_crossing_instances": 1237,
+   "box_crossing_instance_edges": 43365,
+   "distinct_nonempty_added_edge_sets": 1784,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": {
+    "lemma": [
+     "((x*x)*x)*x",
+     "x*((x*x)*x)"
+    ],
+    "lemma_distance_in_proof_box": 7,
+    "instance": [
+     "x*(((x*x)*x)*x)",
+     "x*(x*((x*x)*x))"
+    ]
+   },
+   "seconds": 119.47
+  },
+  {
+   "theory": "1146",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 7,
+   "candidate_lemma_classes": 1865,
+   "lemmas_adding_no_edges": 81,
+   "lemmas_with_box_crossing_instances": 1237,
+   "box_crossing_instance_edges": 10275,
+   "distinct_nonempty_added_edge_sets": 1784,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": {
+    "lemma": [
+     "((x*x)*x)*x",
+     "x*((x*x)*x)"
+    ],
+    "lemma_distance_in_proof_box": 7,
+    "instance": [
+     "((x*x)*x)*x",
+     "x*((x*x)*x)"
+    ]
+   },
+   "seconds": 13.66
+  },
+  {
+   "theory": "0584",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 7,
+   "cap": 9,
+   "candidate_lemma_classes": 64,
+   "lemmas_adding_no_edges": 29,
+   "lemmas_with_box_crossing_instances": 0,
+   "box_crossing_instance_edges": 0,
+   "distinct_nonempty_added_edge_sets": 35,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": null,
+   "seconds": 4.53
+  },
+  {
+   "theory": "0584",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 9,
+   "candidate_lemma_classes": 74,
+   "lemmas_adding_no_edges": 29,
+   "lemmas_with_box_crossing_instances": 10,
+   "box_crossing_instance_edges": 258,
+   "distinct_nonempty_added_edge_sets": 45,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": {
+    "lemma": [
+     "x*x",
+     "(x*x)*(x*x)"
+    ],
+    "lemma_distance_in_proof_box": 3,
+    "instance": [
+     "(x*x)*y",
+     "((x*x)*(x*x))*y"
+    ]
+   },
+   "seconds": 5.44
+  },
+  {
+   "theory": "0584",
+   "lemma_side_cap": 7,
+   "lemma_proof_cap": 9,
+   "cap": 7,
+   "candidate_lemma_classes": 74,
+   "lemmas_adding_no_edges": 29,
+   "lemmas_with_box_crossing_instances": 10,
+   "box_crossing_instance_edges": 48,
+   "distinct_nonempty_added_edge_sets": 45,
+   "groups_of_lemmas_with_identical_added_edges": 0,
+   "lemmas_in_such_groups": 0,
+   "smallest_box_crossing_example": {
+    "lemma": [
+     "x*x",
+     "(x*x)*(x*x)"
+    ],
+    "lemma_distance_in_proof_box": 3,
+    "instance": [
+     "x*x",
+     "(x*x)*(x*x)"
+    ]
+   },
+   "seconds": 0.89
+  }
+ ],
+ "cap_growth": [
+  {
+   "theory": "0038",
+   "small_cap": 5,
+   "big_cap": 7,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": null,
+   "seconds": 0.02
+  },
+  {
+   "theory": "0038",
+   "small_cap": 7,
+   "big_cap": 9,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": null,
+   "seconds": 0.2
+  },
+  {
+   "theory": "1461",
+   "small_cap": 5,
+   "big_cap": 7,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": null,
+   "seconds": 0.02
+  },
+  {
+   "theory": "1461",
+   "small_cap": 7,
+   "big_cap": 9,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": null,
+   "seconds": 0.18
+  },
+  {
+   "theory": "0218",
+   "small_cap": 5,
+   "big_cap": 7,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": null,
+   "seconds": 0.01
+  },
+  {
+   "theory": "0218",
+   "small_cap": 7,
+   "big_cap": 9,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 12,
+   "example_newly_connected": null,
+   "seconds": 0.21
+  },
+  {
+   "theory": "0600",
+   "small_cap": 5,
+   "big_cap": 7,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": null,
+   "seconds": 0.02
+  },
+  {
+   "theory": "0600",
+   "small_cap": 7,
+   "big_cap": 9,
+   "pairs_disconnected_small_connected_big": 9261,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": [
+    "((x*x)*x)*x",
+    "x*((x*x)*x)",
+    5
+   ],
+   "seconds": 0.24
+  },
+  {
+   "theory": "1109",
+   "small_cap": 5,
+   "big_cap": 7,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": null,
+   "seconds": 0.02
+  },
+  {
+   "theory": "1109",
+   "small_cap": 7,
+   "big_cap": 9,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 18,
+   "example_newly_connected": null,
+   "seconds": 0.21
+  },
+  {
+   "theory": "1146",
+   "small_cap": 5,
+   "big_cap": 7,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": null,
+   "seconds": 0.02
+  },
+  {
+   "theory": "1146",
+   "small_cap": 7,
+   "big_cap": 9,
+   "pairs_disconnected_small_connected_big": 7215,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": [
+    "((x*x)*x)*x",
+    "x*((x*x)*x)",
+    7
+   ],
+   "seconds": 0.26
+  },
+  {
+   "theory": "0584",
+   "small_cap": 5,
+   "big_cap": 7,
+   "pairs_disconnected_small_connected_big": 0,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": null,
+   "seconds": 0.02
+  },
+  {
+   "theory": "0584",
+   "small_cap": 7,
+   "big_cap": 9,
+   "pairs_disconnected_small_connected_big": 39,
+   "pairs_strictly_shorter_in_big_box": 0,
+   "example_newly_connected": [
+    "x*x",
+    "(x*x)*(x*x)",
+    3
+   ],
+   "seconds": 0.19
+  }
+ ]
+}

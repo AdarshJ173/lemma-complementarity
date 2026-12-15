@@ -1,0 +1,93 @@
+[
+ {
+  "theory": "0038",
+  "candidates": 519,
+  "add_no_edges": 87,
+  "strictly_subsumed_by_another_candidate": 191,
+  "syntactic_instance_of_another_candidate": 185,
+  "instance_but_not_strictly_subsumed": 0,
+  "example": {
+   "subsumed": "((x*x)*x)*x = x*((x*x)*x)",
+   "by": "((x*x)*x)*y = x*((x*x)*y)"
+  },
+  "seconds": 33.8
+ },
+ {
+  "theory": "1461",
+  "candidates": 441,
+  "add_no_edges": 86,
+  "strictly_subsumed_by_another_candidate": 168,
+  "syntactic_instance_of_another_candidate": 164,
+  "instance_but_not_strictly_subsumed": 0,
+  "example": {
+   "subsumed": "((x*x)*x)*x = x*((x*x)*x)",
+   "by": "((x*x)*x)*y = x*((x*x)*y)"
+  },
+  "seconds": 28.0
+ },
+ {
+  "theory": "0218",
+  "candidates": 684,
+  "add_no_edges": 82,
+  "strictly_subsumed_by_another_candidate": 292,
+  "syntactic_instance_of_another_candidate": 286,
+  "instance_but_not_strictly_subsumed": 0,
+  "example": {
+   "subsumed": "((x*x)*x)*x = x*((x*x)*x)",
+   "by": "((x*x)*x)*y = x*((y*x)*x)"
+  },
+  "seconds": 44.99
+ },
+ {
+  "theory": "0600",
+  "candidates": 628,
+  "add_no_edges": 81,
+  "strictly_subsumed_by_another_candidate": 242,
+  "syntactic_instance_of_another_candidate": 238,
+  "instance_but_not_strictly_subsumed": 0,
+  "example": {
+   "subsumed": "((x*x)*x)*y = ((x*x)*y)*x",
+   "by": "((x*x)*y)*z = ((x*y)*z)*y"
+  },
+  "seconds": 40.1
+ },
+ {
+  "theory": "1109",
+  "candidates": 684,
+  "add_no_edges": 82,
+  "strictly_subsumed_by_another_candidate": 292,
+  "syntactic_instance_of_another_candidate": 286,
+  "instance_but_not_strictly_subsumed": 0,
+  "example": {
+   "subsumed": "((x*x)*x)*x = x*((x*x)*x)",
+   "by": "((x*x)*x)*y = x*((y*x)*x)"
+  },
+  "seconds": 44.37
+ },
+ {
+  "theory": "1146",
+  "candidates": 628,
+  "add_no_edges": 81,
+  "strictly_subsumed_by_another_candidate": 242,
+  "syntactic_instance_of_another_candidate": 238,
+  "instance_but_not_strictly_subsumed": 0,
+  "example": {
+   "subsumed": "((x*x)*x)*y = ((x*x)*y)*x",
+   "by": "((x*x)*y)*z = ((y*x)*z)*y"
+  },
+  "seconds": 41.43
+ },
+ {
+  "theory": "0584",
+  "candidates": 64,
+  "add_no_edges": 29,
+  "strictly_subsumed_by_another_candidate": 13,
+  "syntactic_instance_of_another_candidate": 11,
+  "instance_but_not_strictly_subsumed": 0,
+  "example": {
+   "subsumed": "x*x = ((x*x)*x)*x",
+   "by": "x*y = ((x*y)*x)*x"
+  },
+  "seconds": 4.68
+ }
+]

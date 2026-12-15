@@ -1,0 +1,51 @@
+{
+ "theory": "toy: (x*y)*z = x*(y*z)",
+ "lemma_classes": 70,
+ "lemma_classes_adding_no_edges_at_cap9": 0,
+ "components_examined": 41,
+ "cases_(lemma_pair,target_pair)": 5262530,
+ "delta_histogram": {
+  "-2": 71,
+  "-1": 35963,
+  "0": 5223546,
+  "1": 2950
+ },
+ "positive_delta_cases": 2950,
+ "positive_cases_where_found_geodesic_uses_A_only_and_B_only_edges": 2950,
+ "example_max_d0_then_max_delta": {
+  "lemma_A": [
+   "((x*x)*x)*x",
+   "x*((x*x)*x)"
+  ],
+  "lemma_A_base_distance": 2,
+  "lemma_B": [
+   "((x*x)*y)*x",
+   "x*(x*(y*x))"
+  ],
+  "lemma_B_base_distance": 2,
+  "target": [
+   "((x*x)*(x*x))*x",
+   "x*(((x*x)*x)*x)"
+  ],
+  "d0": 3,
+  "dA": 3,
+  "dB": 3,
+  "dAB": 2,
+  "Delta": 1,
+  "AB_geodesic": [
+   [
+    "((x*x)*(x*x))*x",
+    "B"
+   ],
+   [
+    "x*(x*((x*x)*x))",
+    "A"
+   ],
+   [
+    "x*(((x*x)*x)*x)",
+    null
+   ]
+  ]
+ },
+ "seconds": 13.45
+}
