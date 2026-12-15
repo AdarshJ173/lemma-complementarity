@@ -15,3 +15,12 @@ census: $(IDS:%=results/%/census.csv)
 results/%/census.csv: build/census theories.txt
 	./build/census $*
 .SECONDARY:
+
+build/prepare: src/instances.hpp
+build/instances-test: tests/instances.cpp src/instances.hpp src/search.hpp src/rewrite.hpp
+	mkdir -p build
+	$(CXX) $(CXXFLAGS) $< -o $@
+.PHONY: test-instances
+test-instances: build/instances-test
+	./build/instances-test
+test: test-instances
