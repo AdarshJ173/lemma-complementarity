@@ -41,3 +41,8 @@ build/measure-test: tests/measure.cpp src/measure.hpp src/instances.hpp src/sear
 test-measure: build/measure-test
 	./build/measure-test
 test: test-measure
+
+.PHONY: test-protocol
+test-protocol:
+	PYTHONPATH=src python3 -m unittest discover -s tests -p 'test_*.py'
+test: test-protocol
