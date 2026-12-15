@@ -1,0 +1,35 @@
+{
+  "C": 7,
+  "H": 0,
+  "M": 9,
+  "T": 213,
+  "bands": {
+    "5-0": 1,
+    "7-0": 15,
+    "7-1": 6
+  },
+  "base_eligible": 330,
+  "census_sha256": "f1b81249c0568e075a55da4ba04dffcf91e65b35b8c902e1311a7b3e0812e246",
+  "common": 22,
+  "direct_all": 117,
+  "direct_pilot": 117,
+  "eligible_both": 330,
+  "eligible_sizes": {
+    "5": 1,
+    "7": 21
+  },
+  "family": "0584",
+  "filtered": {
+    "keep": 22,
+    "subset": 13
+  },
+  "global_T_removed": 117,
+  "pilot": 330,
+  "pool": 22,
+  "raw": 35,
+  "rejected": 0,
+  "selection_methods": {
+    "fill": 8,
+    "quota": 14
+  }
+}
