@@ -74,3 +74,41 @@ class Protocol(unittest.TestCase):
         self.assertEqual((row['P'],row['N'],row['hidden']),(1,1,1))
         with self.assertRaises(ValueError):
             savings([3],{'a':[3],'b':[3],'a+b':[1]})
+
+
+class CheckerIO(unittest.TestCase):
+    def test_held_domains(self):
+        from checker import verify_rows, blinded
+        from jobs import jobs_for, request, audit_union
+        pool=list('abcdefgh')
+        totals={k:8-i for i,k in enumerate(pool)}
+        totals.update({p:10 for p in pairs(pool)})
+        totals['g+h']=12
+        f=select(pool,totals)
+        jobs=jobs_for('H',pool,f)
+        keys=[f't{i}' for i in range(40)]
+        d={j:[3]*40 for j in jobs}
+        d['g+h'][0]=2
+        s=savings([3]*40,d)
+        rows=verify_rows('0038',9,11,'H',keys,d,s,f)
+        self.assertIn(('g+h',0),rows)
+        self.assertEqual(len({r for r in rows if '+' not in r[0]}),20)
+        q=list(blinded('0038',9,11,'H',keys,[3]*40,d,rows))
+        self.assertEqual(q[-1][1][-2:],('',''))
+        self.assertEqual(len(q[0][0]),6)
+        self.assertEqual(len(request(pool, keys, jobs).splitlines()),2+8+40+len(jobs))
+        audit=audit_union('0600',f,totals,{p:0 for p in pairs(pool)})
+        self.assertTrue({f[k] for k in ('W','R','G','top2')}.issubset(audit))
+
+    def test_comparison(self):
+        import tempfile
+        from pathlib import Path
+        from checker import compare_files
+        with tempfile.TemporaryDirectory() as d:
+            a,b=Path(d)/'a', Path(d)/'b'
+            a.write_bytes(b'id,value\nrow1,0\n')
+            b.write_bytes(b'id,value\r\nrow1,0\r\n')
+            self.assertEqual(compare_files(a,b),1)
+            b.write_text('id,value\nrow1,1\n')
+            with self.assertRaises(ValueError):
+                compare_files(a,b)
